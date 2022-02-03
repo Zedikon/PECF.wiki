@@ -1,5 +1,3 @@
-Welcome to the PECF wiki!
-
 **PECF DOCS**
 
 **Structure of PECF string:**
