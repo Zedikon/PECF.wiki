@@ -11,6 +11,7 @@ hehe:not hehe
 To parse the PECF string, you need to call the decode function from the main library. This function takes two parameters (the name of the variable that contains the string, the name of the variable whose value should be obtained. See example below.
 
 exampe = "hehe:not hehe"
+
 print(pecf.decode(example, "hehe"))
 
 
