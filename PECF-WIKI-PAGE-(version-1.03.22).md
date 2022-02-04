@@ -2,7 +2,7 @@
 
 **Structure of PECF string:**
 
-the structure of the pecf string consists of the variable name and its value. Let's look at the example below:
+the structure of the pecf string consists of the variable name, its value and tags of the data type of your variable. Let's look at the example below:
 
 hehe:not hehe
 
@@ -18,6 +18,6 @@ print(pecf.decode(example, "hehe"))
 
 **Tags:**
 
-you can say PECF what type of data does this variable carry. At the moment, only two tags are available: integer and string. To specify the PECF type of your variable, put the label "str" or "int" at the end, which respectively means string or integer. If you do not specify a label, PECF will give your variable the type str by default.
+you can say PECF what type of data does this variable carry. At the moment, only two tags are available: integer and string. To specify type of your variable PECF, put the label "str" or "int" at the end, which respectively means string or integer. If you do not specify a label, PECF will give your variable the type string by default.
 
 
