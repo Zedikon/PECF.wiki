@@ -1,4 +1,4 @@
-**PECF DOCS**
+## PECF DOCS
 
 **Structure of PECF string:**
 
