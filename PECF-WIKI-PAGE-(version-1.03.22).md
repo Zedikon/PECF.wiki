@@ -14,7 +14,7 @@ exampe = "hehe:not hehe"
 
 print(pecf.decode(example, "hehe"))
 
-# result: not hehe
+// result: not hehe
 
 **Tags:**
 
