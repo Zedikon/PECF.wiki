@@ -10,11 +10,11 @@ hehe:not hehe
 
 To parse the PECF string, you need to call the decode function from the main library. This function takes two parameters (the name of the variable that contains the string, the name of the variable whose value should be obtained. See example below.
 
-exampe = "hehe:not hehe"
+> exampe = "hehe:not hehe"
 
-print(pecf.decode(example, "hehe"))
+> print(pecf.decode(example, "hehe"))
 
-// result: not hehe
+> // result: not hehe
 
 **Tags:**
 
@@ -24,17 +24,17 @@ see example using tags below.
 
 Int tag:
 
-example = "five: 5 int"
-print(example + 5)
+> example = "five: 5 int"
+> print(example + 5)
 
-// result: 10
+> // result: 10
 
 Str tag:
 
-example = "hehe: nothehe str"
-print(example)
+> example = "hehe: nothehe str"
+> print(example)
 
-// result: not hehe
+> // result: not hehe
 
 ### WARNING
 PECF now not supported more then one meaning of variable, but it will be fixed in next updates.
