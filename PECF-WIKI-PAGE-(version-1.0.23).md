@@ -32,6 +32,7 @@ Int tag:
 Str tag:
 
 > example = "hehe: nothehe str"
+
 > print(example)
 
 > // result: not hehe
