@@ -14,4 +14,9 @@ exampe = "hehe:not hehe"
 
 print(pecf.decode(example, "hehe"))
 
+# result: not hehe
+
+**Tags: **
+you can say PECF what type of data does this variable carry. At the moment, only two tags are available: integer and string. To specify the PECF type of your variable, put the label "str" or "int" at the end, which respectively means string or integer. If you do not specify a label, PECF will give your variable the type str by default.
+
 
