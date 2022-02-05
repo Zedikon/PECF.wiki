@@ -1,1 +1,60 @@
-d
+## PECF DOCS
+
+**Structure of PECF string:**
+
+the structure of the pecf string consists of the variable name, its value and tags of the data type of your variable. Let's look at the example below:
+
+hehe:not hehe
+
+**PECF string parsing:**
+
+To parse a string in PECF, you need to first load a variable with this string into PECF and then decode it. To do this, there are two functions in PECF: load (takes one argument, the name of the variable in which the string is located) and decode (the variable whose value you need to get) See usage examples below
+
+> exampe = "hehe:not hehe"
+
+> pecf.load(example)
+
+> print(pecf.decode("hehe"))
+
+> // result: not hehe
+
+**Tags:**
+
+> do: will execute a python script or perform an operation with numbers (in other words, the equivalent of eval)
+
+> int: integer
+
+> str: string
+
+you can say PECF what type of data does this variable carry. At the moment, only two tags are available: do, integer and string. To specify type of your variable PECF, put the label "str:" or "int:" or "do:" before the value of the variable, which respectively means string, do or integer. If you do not specify a label, PECF will give your variable the type string by default.
+
+see example using tags below.
+
+Int tag:
+
+> example = "five: int: 5"
+> print(example + 5)
+
+> // result: 10
+
+Str tag:
+
+> example = "hehe: str: nothehe"
+
+> pecf.load(example)
+
+> print(pecf.decode(""))
+
+> // result: not hehe
+
+Do tag:
+
+> example = "ded: do: 100-7"
+
+> pecf.load(example)
+
+> print(pecf.decode("ded"))
+
+> // result: 993
+### WARNING
+PECF now not supported more then one meaning of variable, but it will be fixed in next updates.
