@@ -20,11 +20,15 @@ To parse a string in PECF, you need to first load a variable with this string in
 
 **Tags:**
 
-> do: will execute a python script or perform an operation with numbers (in other words, the equivalent of eval)
+> do: will execute a python script or perform an operation with numbers (in other words, the equivalent of eval Therefore, I do not advise using it in public projects to avoid security threats.)
 
 > int: integer
 
 > str: string
+
+> float: floating point number
+
+> hex: if the value is in decimal, it is converted to hexadecimal if in hexadecimal, it is converted to decimal
 
 you can say PECF what type of data does this variable carry. At the moment, only two tags are available: do, integer and string. To specify type of your variable PECF, put the label "str:" or "int:" or "do:" before the value of the variable, which respectively means string, do or integer. If you do not specify a label, PECF will give your variable the type string by default.
 
@@ -49,12 +53,18 @@ Str tag:
 
 Do tag:
 
-> example = "ded: do: 100-7"
+> example = "ded: do: 1000-7"
 
 > pecf.load(example)
 
 > print(pecf.decode("ded"))
 
 > // result: 993
+
+> Hex tag:
+
+> example = "Hex_code: hex: 10 Hex_decode: "
+
+> pecf.load
 ### WARNING
 PECF now not supported more then one meaning of variable, but it will be fixed in next updates.
