@@ -30,7 +30,7 @@ To parse a string in PECF, you need to first load a variable with this string in
 
 > hex: if the value is in decimal, it is converted to hexadecimal if in hexadecimal, it is converted to decimal
 
-you can say PECF what type of data does this variable carry. At the moment, only two tags are available: do, integer and string. To specify type of your variable PECF, put the label "str:" or "int:" or "do:" before the value of the variable, which respectively means string, do or integer. If you do not specify a label, PECF will give your variable the type string by default.
+you can say PECF what type of data does this variable carry. At the moment, only two tags are available: float, hex, do, integer and string. To specify type of your variable PECF, put the label "str:" or "int:" or "do:" or "hex:" or "float:" before the value of the variable, which respectively means string, do or integer. If you do not specify a label, PECF will give your variable the type string by default.
 
 see example using tags below.
 
