@@ -61,9 +61,27 @@ Do tag:
 
 > // result: 993
 
-> Hex tag:
+Float tag:
 
-> example = "Hex_code: hex: 10 Hex_decode: "
+> example = "Float: float: 54"
+
+> pecf.load(example)
+
+> pecf.decode("Float")
+
+// result: 54.0
+
+Hex tag:
+
+> example = "Hex_code: hex: 10 Hex_decode: hex: 0xa"
+
+> pecf.load(example)
+
+> a = pecf.decode("Hex_code") + "" + "pecf.decode("hex_decode")
+
+> print a
+
+// result: 0xa 10
 
 > pecf.load
 ### WARNING
